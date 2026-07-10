@@ -1,0 +1,38 @@
+¿Qué es un modelo de aprendizaje automático?
+Un modelo de aprendizaje automático es un programa capaz de encontrar patrones o tomar decisiones a partir de un conjunto de datos desconocido. Por ejemplo, en el procesamiento del lenguaje natural, los modelos de aprendizaje automático pueden analizar y reconocer correctamente la intención detrás de oraciones o combinaciones de palabras nunca antes escuchadas. En el reconocimiento de imágenes, se puede entrenar un modelo de aprendizaje automático para reconocer objetos, como automóviles o perros. Un modelo de aprendizaje automático puede realizar estas tareas mediante su entrenamiento con un conjunto de datos extenso. Durante el entrenamiento, el algoritmo de aprendizaje automático se optimiza para encontrar ciertos patrones o resultados en el conjunto de datos, según la tarea. El resultado de este proceso, generalmente un programa informático con reglas y estructuras de datos específicas, se denomina modelo de aprendizaje automático.
+
+¿Qué es un algoritmo de aprendizaje automático?
+Un algoritmo de aprendizaje automático es un método matemático para encontrar patrones en un conjunto de datos. Estos algoritmos suelen basarse en la estadística, el cálculo y el álgebra lineal. Algunos ejemplos populares incluyen la regresión lineal, los árboles de decisión, los bosques aleatorios y XGBoost.
+
+¿Qué es el entrenamiento de modelos en el aprendizaje automático?
+El proceso de ejecutar un algoritmo de aprendizaje automático en un conjunto de datos (denominado datos de entrenamiento) y optimizar dicho algoritmo para encontrar ciertos patrones o resultados se denomina entrenamiento del modelo. La función resultante, con sus reglas y estructuras de datos, se denomina modelo de aprendizaje automático entrenado.
+
+¿Cuáles son los diferentes tipos de aprendizaje automático?
+En general, la mayoría de las técnicas de aprendizaje automático se pueden clasificar en aprendizaje supervisado, aprendizaje no supervisado y aprendizaje por refuerzo.
+
+¿Qué es el aprendizaje automático supervisado?
+En el aprendizaje automático supervisado, se proporciona al algoritmo un conjunto de datos de entrada y se le recompensa u optimiza para que cumpla con un conjunto de resultados específicos. Por ejemplo, el aprendizaje automático supervisado se utiliza ampliamente en el reconocimiento de imágenes, mediante una técnica llamada clasificación. También se emplea para predecir datos demográficos, como el crecimiento poblacional o indicadores de salud, mediante una técnica llamada regresión.
+
+¿Qué es el aprendizaje automático no supervisado?
+En el aprendizaje automático no supervisado, el algoritmo recibe un conjunto de datos de entrada, pero no se le recompensa ni se optimiza para obtener resultados específicos; en cambio, se entrena para agrupar objetos según características comunes. Por ejemplo, los sistemas de recomendación de las tiendas en línea se basan en el aprendizaje automático no supervisado, concretamente en una técnica llamada agrupamiento (clustering).
+
+¿Qué es el aprendizaje por refuerzo?
+En el aprendizaje por refuerzo, el algoritmo se entrena a sí mismo mediante numerosos experimentos de ensayo y error. Este tipo de aprendizaje se produce cuando el algoritmo interactúa continuamente con el entorno, en lugar de depender de datos de entrenamiento. Uno de los ejemplos más conocidos de aprendizaje por refuerzo es la conducción autónoma.
+
+¿Cuáles son los diferentes modelos de aprendizaje automático?
+Existen numerosos modelos de aprendizaje automático, y casi todos se basan en algoritmos específicos. Los algoritmos de clasificación y regresión más populares se engloban dentro del aprendizaje automático supervisado, mientras que los algoritmos de agrupamiento se suelen emplear en escenarios de aprendizaje automático no supervisado.
+
+Aprendizaje automático supervisado
+Regresión logística: La regresión logística se utiliza para determinar si una entrada pertenece a un grupo determinado o no.
+SVM: Las máquinas de vectores de soporte (SVM) crean coordenadas para cada objeto en un espacio n-dimensional y utilizan un hiperplano para agrupar objetos por características comunes.
+Naive Bayes: Naive Bayes es un algoritmo que asume la independencia entre variables y utiliza la probabilidad para clasificar objetos en función de sus características.
+Árboles de decisión: Los árboles de decisión también son clasificadores que se utilizan para determinar a qué categoría pertenece una entrada recorriendo las hojas y los nodos de un árbol.
+Regresión lineal: La regresión lineal se utiliza para identificar relaciones entre la variable de interés y las entradas, y predecir sus valores en función de los valores de las variables de entrada .
+kNN: La técnica de k vecinos más cercanos consiste en agrupar los objetos más cercanos en un conjunto de datos y encontrar las características más frecuentes o promedio entre los objetos.
+Bosque aleatorio: Un bosque aleatorio es una colección de muchos árboles de decisión a partir de subconjuntos aleatorios de datos, lo que da como resultado una combinación de árboles que puede ser más precisa en la predicción que un solo árbol de decisión.
+Algoritmos de potenciación: Los algoritmos de potenciación, como Gradient Boosting Machine, XGBoost y LightGBM, utilizan aprendizaje conjunto. Combinan las predicciones de múltiples algoritmos (como árboles de decisión) teniendo en cuenta el error del algoritmo anterior.
+Aprendizaje automático no supervisado
+K-Means: El algoritmo K-Means encuentra similitudes entre objetos y los agrupa en K clústeres diferentes.
+Agrupamiento jerárquico: El agrupamiento jerárquico construye un árbol de clústeres anidados sin necesidad de especificar el número de clústeres.
+¿Qué es un árbol de decisión en el aprendizaje automático (ML)?
+Un árbol de decisión es un método predictivo de aprendizaje automático para determinar a qué clase pertenece un objeto. Como su nombre indica, un árbol de decisión es un diagrama de flujo en forma de árbol donde la clase de un objeto se determina paso a paso utilizando ciertas condiciones conocidas

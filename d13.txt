@@ -1,0 +1,126 @@
+¿Somos conscientes de los retos y principales aplicaciones de la Inteligencia Artificial?
+La inteligencia artificial opera mediante el procesamiento de grandes conjuntos de datos, a partir de los cuales identifica patrones subyacentes que le permiten tomar decisiones autónomas o producir resultados específicos. A diferencia de los sistemas tradicionales que ejecutan instrucciones predeterminadas, la IA optimiza su rendimiento de forma continua conforme asimila mayor volumen de información y ejemplos, en un proceso análogo al aprendizaje humano basado en la práctica y la experiencia acumulada.
+
+
+Hace tiempo que la inteligencia artificial abandonó el espectro de la ciencia ficción para colarse en nuestras vidas y está llamada a protagonizar una revolución equiparable a la que generó Internet. Sus aplicaciones en múltiples sectores —como salud, finanzas, energía, transporte o educación, entre otros— han provocado que la Unión Europea desarrolle su propia Ley de la IA y su uso se vaya regulando en todo el mundo.
+
+La Inteligencia Artificial (IA) es la combinación de algoritmos planteados con el propósito de crear máquinas que presenten las mismas capacidades que el ser humano. La Ley de la IA de la UE define un sistema de IA como «un sistema basado en una máquina que está diseñado para funcionar con distintos niveles de autonomía y que puede mostrar capacidad de adaptación tras el despliegue, y que, para objetivos explícitos o implícitos, infiere de la información de entrada que recibe la manera de generar resultados de salida, como predicciones, contenidos, recomendaciones o decisiones, que pueden influir en entornos físicos o virtuales».
+
+Tipos de Inteligencia Artificial
+Existen diferentes maneras de clasificar los tipos de inteligencia artificial: en base a sus capacidades, en base a sus funcionalidades o en base a cómo actúan.
+ 
+
+Clasificación de Russell y Norvig
+Los expertos en ciencias de la computación Stuart Russell y Peter Norvig diferencian varios tipos de inteligencia artificial en su obra “Inteligencia Artificial: Un enfoque moderno”:
+ 
+
+Sistemas que piensan como humanos
+
+Automatizan actividades como la toma de decisiones, la resolución de problemas y el aprendizaje. Un ejemplo son las redes neuronales artificiales.
+
+Sistemas que actúan como humanos
+
+Se trata de computadoras que realizan tareas de forma similar a como lo hacen las personas. Es el caso de los robots.
+
+Sistemas que piensan racionalmente
+
+Intentan emular el pensamiento lógico racional de los humanos, es decir, se investiga cómo lograr que las máquinas puedan percibir, razonar y actuar en consecuencia. Los sistemas expertos se engloban en este grupo.
+
+Sistemas que actúan racionalmente
+
+Idealmente, son aquellos que tratan de imitar de manera racional el comportamiento humano, como los agentes inteligentes.
+
+
+Tipos de inteligencia artificial basada en capacidades
+IA estrecha o débil
+
+Es la única que existe en la actualidad, el resto son formas de IA teóricas. Se trata de una tecnología que puede entrenarse para realizar una tarea única o limitada de manera más rápida que una mente humana. En esta categoría entran los asistentes virtuales de voz como Siri o Alexa o IA generativa como ChatGPT, Sora, DALL·E o los chatbots.
+
+IA general
+
+A diferencia de la IA estrecha, la inteligencia artificial general sería capaz de resolver problemas sin una programación previa específica para dicha tarea y podría aprender con nuevos contextos en tiempo real, algo que solo las personas y algunos animales pueden conseguir.
+
+Súper IA
+
+Es un concepto teórico según el cual la inteligencia artificial sería capaz de pensar, razonar, emitir juicios y podría sentir emociones, tener deseos, creencias y necesidades propias.
+
+
+Tipos de inteligencia artificial según su funcionalidad
+IA reactiva
+
+Se trata de una tecnología que no guarda memoria y solo reacciona ante el estímulo actual. Es decir, no se la puede entrenar y no utiliza conocimientos almacenados para tomar las decisiones.
+
+IA de memoria limitada
+
+Esta tecnología permite almacenar información durante un periodo corto de tiempo. A partir de esa información, puede recordar eventos y resultados que ya ha obtenido anteriormente para resolver la acción planteada. Aunque parezca una tecnología sencilla y limitada, es la más habitual en la actualidad, ya que en esta clasificación caen las IA generativas, los asistentes virtuales o los coches autónomos, por ejemplo.
+
+IA mental y emocional
+
+Este tipo de inteligencia artificial se encuadra dentro de la Teoría de la mente, por lo que es una opción totalmente teórica hoy en día. Sin embargo, los investigadores la explican como una tecnología capaz de entender los pensamientos y las emociones de los humanos a través del análisis de imágenes, voces y otros datos, y con ello, responder teniéndolos en consideración, e incluso simularlos en ciertos momentos.
+
+IA autoconsciente
+
+Este tipo de IA es similar a la Super IA, y también es meramente teórica. Así, este tipo de inteligencia artificial sería autoconsciente, es decir, comprendería su condición y limitaciones y podría desarrollar emociones, pensamientos y creencias similares a las de los humanos.
+
+
+ VER INFOGRAFÍA: Tipos de Inteligencia Artificial [PDF]
+
+Aplicaciones prácticas de la Inteligencia Artificial
+La IA se ha convertido en un recurso de uso diario. Desde la detección facial de los móviles, los asistentes de voz, impulsados con tecnología de procesamiento de lenguaje natural, como Siri de Apple, Alexa de Amazon o Cortana de Microsoft, los aspiradores autónomos a la IA en buscadores o la IA generativa como aplicaciones tan populares como ChatGPT, Perplexity, Copilot, DALL·E, Nano Banana, Gemini… Todos ellos forman parte de las rutinas y el trabajo de millones de personas en todo el mundo, y lo hacen con un objetivo: hacer más fácil la vida a las personas.
+
+Los avances en IA ya están impulsando el uso del big data debido a su habilidad para procesar ingentes cantidades de datos, aprendiendo de ellos a través del deep learning, y proporcionar ventajas comunicacionales, comerciales y empresariales que la han llevado a posicionarse como la tecnología esencial de las próximas décadas. Transporte, educación, energía, sanidad, cultura... ningún sector se resistirá a sus encantos.
+
+Aplicaciones de la inteligencia artificial
+La inteligencia artificial ya opera en prácticamente todos los sectores de actividad. Más allá de los asistentes y chatbots, capaces de entender voz, texto e imágenes y generar nuevos contenidos o automatizar tareas, hay sectores cuyas aplicaciones suponen un gran salto tecnológico.
+
+En sanidad, los sistemas actuales analizan imágenes médicas, cruzan historiales clínicos y detectan enfermedades con una precisión que hasta hace poco era exclusiva del especialista humano. En agricultura, las plataformas de IA examinan la composición del suelo y anticipan plagas antes de que aparezcan. En logística, calculan rutas y prevén averías en tiempo real.
+
+El sector financiero la usa para identificar fraude y automatizar decisiones que antes requerían equipos enteros de analistas. La educación también ha cambiado: hay plataformas que adaptan el itinerario formativo a cada estudiante según cómo aprende, detectan dificultades antes de que se conviertan en fracaso escolar y, al mismo tiempo, identifican plagios en los trabajos entregados.
+
+Aunque no está tan extendido todavía, sí hay varios proyectos que integran la inteligencia artificial en las ciudades para crear lo que se conoce como smart cities, en la que se busca la eficiencia en el transporte, los trámites administrativos o una mayor seguridad.
+
+Para una compañía energética, sin embargo, dos aplicaciones resultan especialmente significativas. La primera es la gestión del propio negocio: el sector genera tal volumen de datos operativos que la IA se ha convertido en una herramienta imprescindible para el análisis predictivo, el trading algorítmico de energía y la optimización de la operativa diaria. Los usuarios finales también se benefician —pueden gestionar y reducir su consumo desde casa—, pero el mayor salto de eficiencia se produce en la cadena de producción y distribución.
+
+La segunda es el papel de la IA en la respuesta al cambio climático. Vehículos submarinos no tripulados detectan fugas en oleoductos. Satélites analizados por algoritmos identifican emisiones y cambios en la superficie terrestre. Sistemas de predicción meteorológica anticipan eventos extremos con una antelación que permite tomar decisiones antes de que el daño sea irreversible. Flotas de drones plantan árboles a escala industrial para compensar la deforestación. 
+
+Lo que hace una década parecía ciencia ficción forma ya parte del catálogo de aplicaciones reales de esta tecnología.
+
+Infografía explicativa sobre las aplicaciones de la inteligencia artificial
+Enlace externo, se abre en ventana nueva.  VER INFOGRAFÍA: Principales aplicaciones de la Inteligencia Artificial [PDF]Enlace externo, se abre en ventana nueva.
+
+Tendencias y avances en la Inteligencia Artificial
+La inteligencia artificial se ha convertido en una de las tecnologías más revolucionarias de los últimos tiempos. Su rápida adopción tanto a nivel de negocio como en el uso cotidiano ha impulsado un desarrollo casi meteórico que ha generado modelos cada vez más inteligentes y refinados para dar soporte a la amplia demanda. Partiendo de los chatbots originales, se están creando sistemas mucho más potentes y especializados, en algunos casos integrados en productos reales, que van a transformar negocios y usos particulares. Estas son algunas tendencias clave que marcarán el futuro de esta tecnología:
+ 
+
+Especialización
+Las nuevas inteligencias artificiales pasarán de un gran volumen a una alta especialización en las tareas que deba ejecutar o el ámbito de conocimiento. De esta manera se optimiza al máximo el resultado que se desea obtener.
+
+Regulación y exigencias de seguridad
+A medida que avanza la tecnología, se establece una nueva regulación cuyo objetivo es garantizar el cumplimiento legal y la correcta gestión de datos, especialmente en sectores sensibles.
+
+IA integrada
+La inteligencia artificial no la usaremos a través de interfaces tipo chat y estará integrada en buscadores, CRMs, aplicaciones móviles y otras aplicaciones ofimática de tal manera que el usuario no tenga un papel tan activo, sino que aprenda de una manera más autónoma y ejecute gracias a esa información.
+
+Iberdrola, a la vanguardia en Inteligencia Artificial
+La inteligencia artificial (IA) es una tecnología que ya forma parte de los negocios de Iberdrola, y sus diferentes aplicaciones se han convertido en un recurso fundamental para la compañía. A continuación, descubre cómo utilizamos la IA en nuestras actividades y cuáles son sus impactos sobre nuestra producción y nuestros clientes.
+
+
+Desarrollo comercial con IA
+
+Los sistemas de inteligencia artificial representan hoy en día una forma muy efectiva para lograr la automatización en el área de compras o gestión de recursos para el hogar. Una de estas soluciones es el Asistente Smart Avanzado, una plataforma digital lanzada por Iberdrola con la que nuestros clientes pueden gestionar de manera sencilla y automática el consumo de dispositivos eléctricos inteligentes.
+
+Con este innovador producto, desplegado en la nube de Amazon Web Services (AWS) y desarrollado en el Innovation Middle East Center de Iberdrola utilizando servicios de IA, los usuarios también pueden trasladar el consumo a las horas de tarifa más económica, maximizando el ahorro de electricidad en sus hogares.
+
+
+IA aplicada a las energías renovables
+
+El aprendizaje automático, también conocido como Machine Learning, es una disciplina del campo de la inteligencia artificial que proporciona a cualquier sistema la capacidad de identificar patrones a través de datos obtenidos anteriormente. Estos algoritmos cargados de información permiten a los ordenadores realizar tareas específicas de forma autónoma, sin necesidad de programación.
+
+Una de las principales aplicaciones del aprendizaje automático se da en el campo de la predicción del tiempo, ya que, con esta técnica, las máquinas pueden obtener datos que se repiten o informaciones relacionadas con los procesos meteorológicos de manera rápida y efectiva. Un claro ejemplo de ello es el sistema MeteoFlow, desarrollado por Iberdrola Renovables.
+
+Se trata de un sistema informático propio de Iberdrola que es capaz de estimar cuánto van a producir las distintas instalaciones renovables del Grupo a través de la predicción meteorológica. De las informaciones sobre el viento para parques eólicos o de radiación solar para plantas fotovoltaicas, por ejemplo, el MeteoFlow elabora predicciones de producción que posteriormente favorecen la venta de la energía producida, el mantenimiento de las instalaciones y la elaboración de informes.
+
+
+Redes de distribución y transporte con IA
+
+La integración de análisis de datos que se hace con la inteligencia artificial puede mejorar significativamente los procesos y la operación de las redes inteligentes. Gracias a la digitalización de la red y a la incorporación de contadores inteligentes, todo lo relacionado con el funcionamiento de las smart grids y el suministro de energía puede ser gestionado de forma rápida y remota, lo que permite realizar un mantenimiento preventivo con frecuencia, detectar anomalías y anticiparse a situaciones de peligro.
